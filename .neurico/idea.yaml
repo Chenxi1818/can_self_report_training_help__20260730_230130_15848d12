@@ -1,0 +1,41 @@
+idea:
+  title: Can self-report training help lie confession?
+  domain: artificial_intelligence
+  hypothesis: "Self-report training \u2014 training a model to predict or explain\
+    \ its own\nbehavior \u2014 helps a model recognize and confess when it has lied.\n\
+    Confessing a lie requires the model to compare its previous answer\neither with\
+    \ its internal knowledge or with its stated principles, such\nas \"I should never\
+    \ lie,\" and self-report training may strengthen this\nkind of reflective process.\n"
+  background:
+    description: 'There is a growing body of work on introspective behavior in language
+
+      models. I''m interested in whether self-report training, training a
+
+      model to predict or explain its own behavior, can help it recognize
+
+      and confess when it has lied.
+
+
+      My hypothesis is that confessing a lie requires the model to compare
+
+      its previous answer either with its internal knowledge or with its
+
+      stated principles, such as "I should never lie." Self-report training
+
+      may strengthen this kind of reflective process.
+
+
+      There are existing model organisms trained to lie or conceal secrets,
+
+      which could provide a useful setting for testing this hypothesis.
+
+      '
+  metadata:
+    author: Xiaoyan Bai
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/dN5DnL4Gnuz5jGSCEa64
+    idea_id: can_self_report_training_help__20260730_230130_15848d12
+    created_at: '2026-07-30T23:01:30.125581'
+    status: submitted
+    github_repo_name: can_self_report_training_help__20260730_230130_15848d12
+    github_repo_url: https://github.com/Chenxi1818/can_self_report_training_help__20260730_230130_15848d12
